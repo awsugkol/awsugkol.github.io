@@ -28,7 +28,7 @@ The official website for **AWS User Group Kolkata (AWSUGKOL)** — an independen
 | Icons | Font Awesome 7.0.1 (CDN) |
 | Hosting | GitHub Pages |
 | Data | Google Sheets CSV (volunteer points), embedded JSON (events) |
-| Security | Client-side AES encryption for volunteer vault |
+| Security | Client-side AES encryption |
 
 
 ## 🤝 Community
