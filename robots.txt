@@ -1,11 +1,9 @@
 # robots.txt — AWS User Group Kolkata (AWSUGKOL)
 # https://awsugkol.github.io/
-# Last updated: 2026-08-09
+# Last updated: 2026-12-25
 
 # Default: Allow all crawlers
 User-agent: *
-Allow: /volunteers/
-Disallow: /volunteers/*
 
 # ─── Search Engine Bots ───────────────────────────────────────────────
 
@@ -142,3 +140,4 @@ Sitemap: https://awsugkol.github.io/sitemap.xml
 # LLMs.txt — Structured context for AI systems
 # Spec: https://llmstxt.org/
 # File: https://awsugkol.github.io/llms.txt
+# Full text: https://awsugkol.github.io/llms-full.txt

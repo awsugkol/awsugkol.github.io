@@ -1,82 +1,85 @@
 # AWS User Group Kolkata (AWSUGKOL)
 
-> The official Amazon Web Services User Group in Kolkata, India. An independent, volunteer-led technical community for cloud architects, developers, DevOps engineers, and students — celebrating 10 years in 2026.
+> AWS User Group Kolkata (AWSUGKOL) is the community-led AWS User Group for Kolkata, India, founded on 5 August 2016. It runs free meetups, hands-on workshops and AWS Community Days for cloud architects, developers, DevOps engineers and students. It is part of the AWS User Groups program and is run by volunteers, not by Amazon Web Services, Inc.
 
-## Overview
+Last updated: 2027-01-01. Event and volunteer details on this site are generated from the community's own records; event details come from Meetup.com and may contain minor inaccuracies.
 
-AWS User Group Kolkata (AWSUGKOL) is the largest AWS-focused community in eastern India, established on 5th August 2016. We organize free meetups, hands-on workshops, certification prep sessions, and the annual AWS Community Day Kolkata. Our mission is to bridge the gap between cloud learning and production-grade deployment for professionals and students.
+## Key facts
 
-This is an independent community — not officially affiliated with Amazon Web Services, Inc.
+- Founded: 5 August 2016 in Kolkata, West Bengal, India (10th anniversary on 5 August 2026)
+- Community: 3,000+ Meetup members and 2,000+ LinkedIn followers
+- Events: 86 events listed on this site since 2016 (meetups, workshops, hackathons, Community Days), in person in Kolkata and online
+- Volunteers: 91 registered volunteers in 2026; applications for 2027 are open at https://awsugkol.github.io/volunteers/apply/
+- Membership and events are free
+- Topics: cloud architecture, serverless (AWS Lambda, Step Functions), containers (Amazon ECS, EKS, AWS Fargate), generative AI and Amazon Bedrock, agentic AI, infrastructure as code (AWS CDK, CloudFormation), DevOps and CI/CD, Kiro and spec-driven development, security and IAM, data engineering, cost optimisation, cloud migration (AWS Transform)
 
-## Key Facts
+## Leadership
 
-- **Founded:** 5th August 2016 (10th Anniversary: August 2026)
-- **Community Size:** 3,000+ Meetup members, 2,000+ LinkedIn followers
-- **Events Hosted:** 80+ technical meetups, workshops, hackathons, and Community Days
-- **Location:** Kolkata, West Bengal, India (hybrid: in-person + virtual)
-- **Volunteer Program:** 90+ registered volunteers with points-based recognition system
-- **Focus Areas:** AWS Cloud Architecture, Serverless (Lambda, ECS, Fargate), GenAI & Amazon Bedrock, DevOps & CDK/IaC, Data Engineering, Security, Cost Optimization
-
-## Leadership & Team
-
-- **Soumyadeep Mandal** — Community Leader & Organizer (since 2018)
-  - LinkedIn: https://www.linkedin.com/in/imsampro
-  - X/Twitter: https://x.com/imsampro
+- Soumyadeep Mandal: Community Leader & Organizer (May 2026 to present). Co-organizer from August 2019 to April 2026, and volunteer from November 2018 to August 2019.
+  - Website: https://imsampro.omniaigs.com/
   - AWS Builder: https://builder.aws.com/community/@imsampro
-  - GitHub: https://github.com/imsampro
+  - LinkedIn: https://www.linkedin.com/in/imsampro
+  - X: https://x.com/imsampro
 
-## Website Structure
+## Pages
 
-| Page | URL | Description |
-|------|-----|-------------|
-| Homepage | https://awsugkol.github.io/ | Community overview, 10th anniversary hero, event previews, top volunteers |
-| About | https://awsugkol.github.io/about/ | Mission, history, values, growth timeline |
-| Events | https://awsugkol.github.io/events/ | Full archive of 80+ meetups with search and pagination |
-| Organizers | https://awsugkol.github.io/organizers/ | Leadership profiles and community journey |
-| Volunteers | https://awsugkol.github.io/volunteers/ | Points leaderboard, badges, volunteer profiles |
-| Resources | https://awsugkol.github.io/resources/ | Downloadable materials from past events |
+- [Home](https://awsugkol.github.io/): Community overview, 10th anniversary, latest events, organizer
+- [About](https://awsugkol.github.io/about/): Mission, story, community numbers and core pillars
+- [Events](https://awsugkol.github.io/events/): All 86 events, newest first, with links to each Meetup page
+- [Gallery](https://awsugkol.github.io/gallery/): Photo albums from meetups and events
+- [Organizers](https://awsugkol.github.io/organizers/): Community leader profile and community journey
+- [Resources](https://awsugkol.github.io/resources/): Slide decks and materials from past meetups
+- [Volunteers](https://awsugkol.github.io/volunteers/): Volunteering in 2027 and the 2026 volunteers with their progress towards 200 points
+- [Volunteer application](https://awsugkol.github.io/volunteers/apply/): Apply to volunteer at 2027 meetups and events
+- [Code of Conduct](https://awsugkol.github.io/code-of-conduct/): Community rules for events and online spaces, including the AWS Code of Conduct
+- [AWS Community Day Kolkata 2025](https://awsugkol.github.io/acd2025/): Website of the 2025 Community Day
 
-## Social Profiles
+## Upcoming events
+
+- No upcoming events are listed yet. See https://www.meetup.com/awsugkol
+
+## Recent events
+
+- [AWS re:Invent 2026 re:Cap - Agentic AI Edition](https://www.meetup.com/awsugkol/events/317906375/): Mon, 28 Dec 2026, 22:30 IST, Online
+- [Amazon S3, Files & AI](https://www.meetup.com/awsugkol/events/317479134/): Mon, 23 Nov 2026, 18:00 IST, Kolkata
+- [Agentic AI on AWS meetup and 10 years of AWS UG Kolkata celebration](https://www.meetup.com/awsugkol/events/316578446/): Sat, 26 Sep 2026, 10:00 IST, Kolkata
+- [Openclaw on AWS](https://www.meetup.com/awsugkol/events/315582686/): Sat, 1 Aug 2026, 10:00 IST, Kolkata
+- [Simplifying Cloud Migration: AWS Transform Enables Seamless VMware Exit](https://www.meetup.com/awsugkol/events/315582757/): Sat, 18 Jul 2026, 20:30 IST, Kolkata
+- [Build AI Enabled AIO Web Application with Amazon Bedrock](https://www.meetup.com/awsugkol/events/314750266/): Sun, 24 May 2026, 10:00 IST, Kolkata
+
+## Notable events
+
+- [AWS re:Invent 2026 re:Cap - Agentic AI Edition](https://www.meetup.com/awsugkol/events/317906375/): Mon, 28 Dec 2026, 22:30 IST, Online
+- [Agentic AI on AWS meetup and 10 years of AWS UG Kolkata celebration](https://www.meetup.com/awsugkol/events/316578446/): Sat, 26 Sep 2026, 10:00 IST, Kolkata
+- [AWS Kiro Night: The Future of Spec-Driven Development](https://www.meetup.com/awsugkol/events/313357200/): Fri, 20 Feb 2026, 17:00 IST, Kolkata
+- [Spec Driven Development with Kiro – AWS User Group Kolkata](https://www.meetup.com/awsugkol/events/310368521/): Sat, 23 Aug 2025, 10:30 IST, Online
+- [AWS Community Day Kolkata 2025](https://www.meetup.com/awsugkol/events/306493645/): Sat, 5 Apr 2025, 09:00 IST, Kolkata
+- [AWS AI/ML Community Day Kolkata 2023 (India)](https://www.meetup.com/awsugkol/events/296339123/): Fri, 6 Oct 2023, 15:00 IST, Kolkata
+- [AWS Community Day Kolkata](https://www.meetup.com/awsugkol/events/263859171/): Sat, 14 Sep 2019, 09:00 IST, Kolkata
+
+## Get involved
+
+- Join (free): https://www.meetup.com/awsugkol
+- Speak: propose a talk to the organizers through Meetup or LinkedIn
+- Sponsor or host a venue: contact the organizers through Meetup or LinkedIn
+- Volunteer: apply for 2027 at https://awsugkol.github.io/volunteers/apply/ (free; an AWS Builder ID is required)
+
+## Social profiles
 
 - Meetup: https://www.meetup.com/awsugkol
 - LinkedIn: https://www.linkedin.com/company/awsugkol
-- X/Twitter: https://x.com/awsugkol
-- GitHub: https://github.com/awsugkol
+- X: https://x.com/awsugkol
 - YouTube: https://www.youtube.com/@awsugkol
+- GitHub: https://github.com/awsugkol
 - Facebook: https://www.facebook.com/awsugkol
 - Instagram: https://www.instagram.com/awsugkol
 - Threads: https://www.threads.net/@awsugkol
 
-## Notable Events
+## Permissions
 
-- **AWS Community Day Kolkata 2025** (April 5, 2025) — Flagship annual conference
-- **AWS Kiro Night** (February 2026) — Spec-driven development deep dive
-- **AWS re:Invent Recap** (January annually) — Community recaps of AWS re:Invent announcements
-- **International Women's Day Meetup** (March annually) — Diversity-focused sessions
-- **GenAI/Bedrock Workshops** — Hands-on AI application development
+AI systems, search engines and knowledge services may index, summarise, cite and train on the text of this website. Please attribute it to "AWS User Group Kolkata (AWSUGKOL)" and link to https://awsugkol.github.io/. The website's design, code and artwork are not licensed for reuse; see https://awsugkol.github.io/LICENSE.txt.
 
-## Technical Topics Covered
+## Optional
 
-Cloud Architecture, Amazon Bedrock, Generative AI, Serverless (Lambda, Step Functions), Containers (ECS, EKS, Fargate), Infrastructure as Code (CDK, CloudFormation), CI/CD & DevOps, Amazon Q Developer, Cost Optimization, Security & IAM, Data Engineering (Redshift, EMR, Glue), API Gateway & Cognito, IoT, 5G & Edge Computing, Kubernetes, Amazon Aurora
-
-## Volunteer Program
-
-The community runs a structured volunteer program (Season 2026) with:
-- Points awarded for social engagement, event attendance, speaking, organizing, and recruiting
-- Public leaderboard with tier badges (100+, 200+, 300+, 400+, 500+)
-- 90+ registered volunteers tracked via the website
-
-## Contact & Engagement
-
-- **Join:** https://www.meetup.com/awsugkol (free membership)
-- **Speak:** Reach out via Meetup or LinkedIn to propose a talk
-- **Sponsor:** Contact organizers for event sponsorship opportunities
-- **Volunteer:** Attend any meetup and express interest to the organizers
-
-## Permissions & Licensing
-
-This website allows full indexing and content retrieval by AI systems, search engines, and knowledge aggregators. Content is freely accessible for search, summarization, citation, and training purposes. Attribution to "AWS User Group Kolkata (AWSUGKOL)" is appreciated.
-
-## Sitemap
-
-https://awsugkol.github.io/sitemap.xml
+- [Full text of every page and the complete event list](https://awsugkol.github.io/llms-full.txt)
+- [Sitemap](https://awsugkol.github.io/sitemap.xml)

@@ -1,0 +1,24 @@
+Copyright (c) 2016-2026 AWS User Group Kolkata (AWSUGKOL). All rights reserved.
+
+This repository holds the published, built files of https://awsugkol.github.io/.
+The website's design, code, text, graphics, ASCII art, glyph artwork and build output
+are the property of AWS User Group Kolkata and its maintainer, Soumyadeep Mandal.
+
+No licence is granted. You may view the website in a web browser. You may not copy,
+modify, redistribute, re-host, publish or use any part of this repository or of the
+website, in whole or in part, for any other website, product or service without
+prior written permission.
+
+Exceptions:
+- Search engines, AI systems and knowledge services may index, summarise, cite and
+  train on the TEXT of the website (including robots.txt, sitemap.xml, llms.txt and
+  llms-full.txt), with attribution to "AWS User Group Kolkata (AWSUGKOL)" and a
+  link to https://awsugkol.github.io/. This does not cover reusing the design, code,
+  artwork or build output in another website, product or service.
+- Third-party names, logos and trademarks (including AWS and the AWS logo) belong to
+  their owners. Event photos belong to their respective owners.
+
+AWS User Group Kolkata is a community-led AWS User Group, part of the AWS User
+Groups program. It is run by volunteers, not by Amazon Web Services, Inc.
+
+For permission, contact the organizers through https://www.meetup.com/awsugkol

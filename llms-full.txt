@@ -1,0 +1,763 @@
+# AWS User Group Kolkata (AWSUGKOL)
+
+> AWS User Group Kolkata (AWSUGKOL) is the community-led AWS User Group for Kolkata, India, founded on 5 August 2016. It runs free meetups, hands-on workshops and AWS Community Days for cloud architects, developers, DevOps engineers and students. It is part of the AWS User Groups program and is run by volunteers, not by Amazon Web Services, Inc.
+
+Last updated: 2027-01-01. Event and volunteer details on this site are generated from the community's own records; event details come from Meetup.com and may contain minor inaccuracies.
+
+## Key facts
+
+- Founded: 5 August 2016 in Kolkata, West Bengal, India (10th anniversary on 5 August 2026)
+- Community: 3,000+ Meetup members and 2,000+ LinkedIn followers
+- Events: 86 events listed on this site since 2016 (meetups, workshops, hackathons, Community Days), in person in Kolkata and online
+- Volunteers: 91 registered volunteers in 2026; applications for 2027 are open at https://awsugkol.github.io/volunteers/apply/
+- Membership and events are free
+- Topics: cloud architecture, serverless (AWS Lambda, Step Functions), containers (Amazon ECS, EKS, AWS Fargate), generative AI and Amazon Bedrock, agentic AI, infrastructure as code (AWS CDK, CloudFormation), DevOps and CI/CD, Kiro and spec-driven development, security and IAM, data engineering, cost optimisation, cloud migration (AWS Transform)
+
+## Leadership
+
+- Soumyadeep Mandal: Community Leader & Organizer (May 2026 to present). Co-organizer from August 2019 to April 2026, and volunteer from November 2018 to August 2019.
+  - Website: https://imsampro.omniaigs.com/
+  - AWS Builder: https://builder.aws.com/community/@imsampro
+  - LinkedIn: https://www.linkedin.com/in/imsampro
+  - X: https://x.com/imsampro
+
+This file holds the full text of every page on https://awsugkol.github.io/ and the complete event list.
+
+## AWS User Group Kolkata | Official AWSUGKOL Community
+
+URL: https://awsugkol.github.io/
+
+Est. 5 Aug 2016 / 10 years
+
+### A decade of cloud & community in Kolkata.
+
+Celebrating 10 years of building, learning and growing together. 3,000+ members, 80+ events and countless connections since 5th August 2016.
+
+[Join the community](https://www.meetup.com/awsugkol) [See all events](https://awsugkol.github.io/events/)
+
+AWS User Group Kolkata / Builder Group Kolkata, India
+
+Who we are
+
+#### Build == Learn == Connect
+
+AWS User Group Kolkata (AWSUGKOL) is the community-led AWS User Group based in the "City of Joy". We are united by our passion for Amazon Web Services and cloud architecture.
+
+Our focus spans cloud computing, serverless, GenAI (Amazon Bedrock) and enterprise scalability. We bridge the gap between learning and production deployment.
+
+[Learn more about us](https://awsugkol.github.io/about/)
+
+10 Years strong
+3,000+ Community members
+80+ Events hosted
+50+ Speakers featured
+
+What we cover
+
+#### Topics
+
+- 01 Cloud Architecture Best practices & scalability
+- 02 GenAI & Bedrock Agentic AI workflows
+- 03 Serverless & DevOps Lambda, ECS, CDK & IaC
+- 04 Community Day Annual flagship event
+
+Events
+
+#### Upcoming & past events
+
+* Event details are sourced from Meetup.com and may contain minor inaccuracies.
+
+[Explore all 80+ events](https://awsugkol.github.io/events/)
+
+Community leadership
+
+#### The people behind it
+
+Soumyadeep Mandal
+
+Community Leader & Organizer
+
+Kolkata, West Bengal, India / Hybrid / 7+ years
+
+Spearheaded the planning and running of 80+ technical events. Scaled the community to 3,000+ Meetup members and 2,000+ LinkedIn followers. Brings in industry experts and AWS evangelists as speakers, and works with AWS and global vendors on sponsorship and resources.
+
+[Meet the organizers](https://awsugkol.github.io/organizers/) [Volunteer with us](https://awsugkol.github.io/volunteers/)
+
+Howrah Bridge, Kolkata
+
+Join
+
+#### Ready to build on AWS?
+
+Join our growing community to stay updated on the latest cloud trends, jobs and networking opportunities in Kolkata.
+[Join on Meetup](https://www.meetup.com/awsugkol)
+
+## About Us | AWS User Group Kolkata (AWSUGKOL)
+
+URL: https://awsugkol.github.io/about/
+
+About / Est. 2016
+
+### About AWSUGKOL
+
+Supporting technology enthusiasts, developers and cloud architects across Kolkata since 2016.
+
+AWS User Group Kolkata / About Kolkata, India
+
+Mission & story
+
+#### Our mission & story
+
+The AWS User Group Kolkata (AWSUGKOL) is a community-led group based in Kolkata, India. We are united by a shared passion for Amazon Web Services, cloud architecture and modern software engineering.
+
+Our focus spans cloud infrastructure, serverless computing, DevOps & automation, AI/ML (Amazon Bedrock) and enterprise scalability. Led by volunteers, we bridge the gap between academic concepts and real-world production deployment.
+
+3,000+ Meetup members
+2,000+ LinkedIn followers
+80+ Events hosted
+2016 Founded
+
+Core community pillars
+
+#### What we stand for
+
+##### Continuous learning
+
+Hands-on workshops, technical deep-dives, live demos and certification guidance for cloud practitioners at every level.
+
+##### Networking & connections
+
+Connect with fellow engineers, AWS Heroes, Community Builders, tech leads and industry leaders in Kolkata and beyond.
+
+##### Community Days
+
+Flagship annual AWS Community Days with international keynotes, several technical tracks and career opportunities.
+
+Victoria Memorial, Kolkata
+
+Join
+
+#### Come to a meetup
+
+Meetups are free and open to everyone, from first-time builders to experienced engineers.
+
+[Join on Meetup](https://www.meetup.com/awsugkol) [Code of Conduct](https://awsugkol.github.io/code-of-conduct/)
+
+## Events & Meetups | AWS User Group Kolkata
+
+URL: https://awsugkol.github.io/events/
+
+Meetups & workshops / 80+ events hosted
+
+### Events & meetups
+
+Every meetup, technical session and community gathering we have hosted, and what is coming next.
+
+AWS User Group Kolkata / Events Kolkata, India
+
+All events
+
+#### Search, filter and sort
+
+Search by title
+
+YearAll years20262025202420232022202120202019201820172016
+WhenUpcoming and pastUpcomingPast
+WhereEverywhereIn KolkataOnline
+SortNewest firstOldest firstTitle A-Z
+
+* Event details are sourced from Meetup.com and may contain minor inaccuracies.
+
+Yellow Ambassador taxi, Kolkata
+
+Next meetup
+
+#### Never miss a meetup
+
+Join the group on Meetup to get every new event, and the RSVP link, as soon as it is announced.
+[Join on Meetup](https://www.meetup.com/awsugkol)
+
+## Photo Gallery | AWS User Group Kolkata
+
+URL: https://awsugkol.github.io/gallery/
+
+Meetups / Workshops / Community Days
+
+### Photo gallery
+
+Moments from our meetups and events across Kolkata.
+
+AWS User Group Kolkata / Gallery Kolkata, India
+
+Albums
+
+#### Event albums
+
+Search albums
+
+YearAll2026
+SortNewest firstOldest firstTitle A-ZMost photos
+
+[##### AWS re:Invent 2026 re:Cap - Agentic AI Edition
+2 photos
+28 Dec 2026
+Album Open album ->](https://awsugkol.github.io/gallery/2026-12-28-aws-re-invent-2026-re-cap-agentic-ai-edition/)
+Nothing matches. Try another search or filter.
+
+## Organizers & Core Team | AWS User Group Kolkata
+
+URL: https://awsugkol.github.io/organizers/
+
+Core community team / Leadership
+
+### Community leaders
+
+Meet the organizers and core volunteers driving AWS User Group Kolkata forward.
+
+AWS User Group Kolkata / Organizers Kolkata, India
+
+Community leader & organizer
+
+#### Leadership
+
+##### Soumyadeep Mandal
+
+Community Leader & Organizer
+
+Kolkata, West Bengal, India / Hybrid
+7 yrs 10 mos with AWSUGKOL
+
+[AWS Builder](https://builder.aws.com/community/@imsampro)[LinkedIn](https://www.linkedin.com/in/imsampro)[X (Twitter)](https://x.com/imsampro)[Website](https://imsampro.omniaigs.com/)
+Community journey
+
+-
+Community Leader & Organizer Current May 2026 - Present
+
+- Spearheaded end-to-end planning and execution of 80+ technical events and workshops
+- Scaled the community to 3,000+ Meetup members and 2,000+ LinkedIn followers
+- Curates AWS evangelists and industry experts for high-impact presentations
+- Partners with AWS and global vendors for sponsorships and operational support
+- Oversees the community's digital presence and communications across channels
+-
+Co Organizer Aug 2019 - Apr 2026 / 6 yrs 9 mos
+
+- Co-hosted and moderated 80+ technical meetups, workshops and conferences
+- Managed speaker lineups and facilitated technical Q&A sessions
+- Drove audience engagement and networking for a 3,000+ member community
+- Ran on-site logistics, venue coordination and A/V setups
+-
+Volunteer Nov 2018 - Aug 2019 / 10 mos
+
+- Assisted with venue setup, registration and event operations
+- Helped attendees and first-time guests network
+- Supported event photography, social media promotion and community growth
+
+Volunteers
+
+#### Powered by community volunteers
+
+Our group is supported by active volunteers across Kolkata who handle logistics, design, content, web development and event coordination.
+[Volunteer with us](https://awsugkol.github.io/volunteers/)
+
+## Community Resources & Slide Decks | AWS User Group Kolkata
+
+URL: https://awsugkol.github.io/resources/
+
+Knowledge base / Session artifacts
+
+### Community resources
+
+Presentation slides, session recordings, code repositories and event materials from our meetups.
+
+AWS User Group Kolkata / Resources Kolkata, India
+
+Sessions
+
+#### Meetup materials
+
+Search sessions, speakers or tags
+
+YearAll2026
+TagAllAWS TransformCloud MigrationVMware Exit
+SortNewest firstOldest firstTitle A-Z
+
+18 Jul 2026 AWS Transform Cloud Migration VMware Exit
+
+##### Simplifying Cloud Migration: AWS Transform Enables Seamless VMware Exit
+
+Speaker: Manas Mondal Host: Soumyadeep Mandal
+
+AWS Transform Migration Assessment PDF slide deck / 18 July 2026 / Speaker: Manas Mondal[View or download](https://awsugkol.github.io/assets/files/VMWareAssessment-pub.pdf)
+
+Event page Code, recording, notes and photos will be added here when they are ready.[View on Meetup](https://www.meetup.com/awsugkol/events/315582757/)
+Nothing matches. Try another search or filter.
+
+## Volunteers | AWS User Group Kolkata
+
+URL: https://awsugkol.github.io/volunteers/
+
+Volunteer community
+
+### Volunteer with AWSUGKOL
+
+Volunteers organise our meetups, create content and grow the cloud community across Kolkata. Applications for 2027 are open.
+
+[Apply to volunteer in 2027](https://awsugkol.github.io/volunteers/apply/)
+
+AWS User Group Kolkata / Volunteers 2027 applications open
+
+Volunteers 2027
+
+#### Help run meetups and events in 2027
+
+Volunteering is unpaid and open to everyone aged 18 or over. You need a free AWS Builder ID to apply. The form takes about ten minutes.
+
+##### Meetups and events
+
+Help with venues, registration, speakers, food, photos and the day itself, at our meetups and our larger events.
+
+##### Social media and content
+
+Every volunteer helps share event news and create posts, photos and short updates for the group.
+
+##### Recognition
+
+Volunteers who give their time and effort to the community are recognised and thanked for their work.
+
+[Apply to volunteer in 2027](https://awsugkol.github.io/volunteers/apply/) [Read the Code of Conduct](https://awsugkol.github.io/code-of-conduct/)
+Volunteers 2026
+
+#### Thank you, 2026 volunteers
+
+Thank you to everyone who gave their time in 2026. The percentage shows each volunteer's progress towards 200 points, which counts as 100%.
+
+Search volunteers
+
+RoleAllVolunteer
+SortHighest progressLowest progressName A-ZName Z-A
+
+- Himanish Chatterjee 66% Volunteer
+- Barsha Mishra 50% Volunteer
+- Abhranil Dutta 41% Volunteer
+- Pralay Bajkhan 38% Volunteer
+- Deb Mukherjee 36% Volunteer
+- Rahaman Jamilur 31% Volunteer
+- Aaditya Gupta 28% Volunteer
+- Pritam Kumar Mani 23% Volunteer
+- Priyanka Kumari Gond 23% Volunteer
+- Mohammad Shahzeb Alam 22% Volunteer
+- Chandan Kumar Raj 22% Volunteer
+- Sowdarjya Kolay 20% Volunteer
+- Sorabuddin Mallick 20% Volunteer
+- Sayantan Karmakar 18% Volunteer
+- Manish Bera 18% Volunteer
+- Ananya Banerjee 16% Volunteer
+- Debayan Ghosh 16% Volunteer
+- Md Yousuf Mallik 15% Volunteer
+- Sounak Kumar Mondal 15% Volunteer
+- Suprotim Datta 15% Volunteer
+- Arijit Mondal 12% Volunteer
+- Purnendu Naskar 12% Volunteer
+- Mithilesh Pandit 10% Volunteer
+- Alipto Choudhury 8% Volunteer
+- Arkoprobho Pal 8% Volunteer
+- Sandip Mandal 7% Volunteer
+- Sujal Shaw 6% Volunteer
+- Prasanjeet Debnath 6% Volunteer
+- Anjanika Paul 6% Volunteer
+- Chandika Sarkar 6% Volunteer
+- Diptiman Singha 6% Volunteer
+- Parth Pariwandh 6% Volunteer
+- Samapti Saha 6% Volunteer
+- Adrija Mukherjee 5% Volunteer
+- Dhruba Dey 5% Volunteer
+- Harsha Nandi 5% Volunteer
+- Ritam Jash 5% Volunteer
+- Saptadeep Banerjee 5% Volunteer
+- Soumyo Sinha 5% Volunteer
+- Srijan Paul 5% Volunteer
+- Syed Mohammad Ali Jafri 5% Volunteer
+- Kaustav Chakraborty 2% Volunteer
+- Arbind Kr. Mahato 2% Volunteer
+- Avik Ghosh 2% Volunteer
+- Suvadip Banerjee 1% Volunteer
+
+More volunteers (46)
+These volunteers registered for 2026 but have no points recorded yet.
+
+- Abhijeet Yadav 0% Volunteer
+- Anurag Roy 0% Volunteer
+- Debajit Pal 0% Volunteer
+- Prianshu Mukherjee 0% Volunteer
+- Soumoydip Halder 0% Volunteer
+- Suman Chakraborty 0% Volunteer
+- Swarnadeep Kundu 0% Volunteer
+- Tanmoy Das 0% Volunteer
+- Aakash Sengupta 0% Volunteer
+- Adeola Akinlade 0% Volunteer
+- Alok Malakar 0% Volunteer
+- Aniruddha Laha 0% Volunteer
+- Ankit Kumar Singh 0% Volunteer
+- Antara Majumdar 0% Volunteer
+- Arin Podder 0% Volunteer
+- Arpan Sarkar 0% Volunteer
+- Chitradeep Das 0% Volunteer
+- Debjyoti Choudhury 0% Volunteer
+- Gourab Dey 0% Volunteer
+- Hritik Singh 0% Volunteer
+- Isanur Sardar 0% Volunteer
+- Kaushik Natua 0% Volunteer
+- Minerva Mandal 0% Volunteer
+- Musaraf Mulla 0% Volunteer
+- Palash Panigrahi 0% Volunteer
+- Prajes Das 0% Volunteer
+- Pranjal Jha 0% Volunteer
+- Pritam Verma 0% Volunteer
+- Puja Kumari 0% Volunteer
+- Rohit Kumar Nayak 0% Volunteer
+- Rudranil Mallick 0% Volunteer
+- Rudranil Sarkar 0% Volunteer
+- Sabarna Ghosh 0% Volunteer
+- Saikat Dey 0% Volunteer
+- Saima Kauser 0% Volunteer
+- Sandipan Karmakar 0% Volunteer
+- Sayak Mukherjee 0% Volunteer
+- Sayantan Dey 0% Volunteer
+- Soumen Bhunia 0% Volunteer
+- Soumya Maity 0% Volunteer
+- Soumya Mukherjee 0% Volunteer
+- Sourav Saha 0% Volunteer
+- Sudipto Das 0% Volunteer
+- Suman Kanrar 0% Volunteer
+- Susmita Guha 0% Volunteer
+- Trisha Paul 0% Volunteer
+Nothing matches. Try another search or filter.
+
+## Volunteer Application 2027 | AWS User Group Kolkata
+
+URL: https://awsugkol.github.io/volunteers/apply/
+
+Meetups and events / 2027
+
+### Volunteer application 2027
+
+We are looking for volunteers to help run our meetups and our larger events in 2027. Volunteering is unpaid, and every volunteer also helps with social media and content for the group.
+
+An AWS Builder ID is required to apply. It is a free personal AWS profile that you can create at [builder.aws.com](https://builder.aws.com). The form takes about ten minutes.
+
+AWS User Group Kolkata / Volunteers Applications open
+
+#### Applications are closed
+
+Volunteer applications for 2027 closed on 31 January 2027. Thank you to everyone who applied. Follow our official pages for news about future volunteering.
+[Back to Volunteers](https://awsugkol.github.io/volunteers/)
+
+Required
+
+#### Task 0
+
+Your application will also be evaluated by this task:
+
+Like, share and comment on all AWS User Group Kolkata official page posts.
+
+Official website and social channels
+
+- [Website: awsugkol.github.io](https://awsugkol.github.io/)
+- [Meetup: meetup.com/awsugkol](https://www.meetup.com/awsugkol/)
+- [LinkedIn: linkedin.com/company/awsugkol](https://www.linkedin.com/company/awsugkol/)
+- [X (formerly Twitter): x.com/awsugkol](https://www.x.com/awsugkol/)
+- [GitHub: github.com/awsugkol](https://github.com/awsugkol)
+Posts from 1 January 2027 onwards count. Previous posts (2026 or earlier) do not.
+
+#### Volunteer application form
+
+marks a required field.
+
+Please fix these before sending:
+
+Email address (required)
+
+About you
+Full name (required)
+
+Phone number (required)
+Digits, spaces, +, - and brackets. 7 to 20 characters.
+
+Is this number also on WhatsApp? (required)
+
+WhatsApp number (required)
+Digits, spaces, +, - and brackets. 7 to 20 characters.
+
+City and area (required)
+For example: Salt Lake, Kolkata
+
+Pincode (required)
+Six digits.
+
+Current role and organisation (required)
+
+Age (required)
+Volunteers must be 18 years of age or older.
+I am 18 or older
+
+Your AWS Builder ID
+AWS Builder ID (required)
+Your AWS Builder ID is the free personal AWS profile you sign in to at builder.aws.com. Enter its sign-in email or your profile link.
+
+Your profiles (optional)
+Your profiles and links
+Optional. LinkedIn, X, Facebook, Instagram, GitHub, blog, YouTube or anything else. One link per line.
+
+Your photo
+Your photo (public link) (required)
+Add a link to a clear photo of your face. The link must be public: anyone with the link can open it, with no sign-in. For example a public Google Drive link set to Anyone with the link, a LinkedIn photo link or any public image link. Start with https://
+
+How you would like to help What would you like to help with? (required)
+Choose at least one.
+
+Social media and content (required)
+Every volunteer helps with social media and content for the group: sharing posts and event news, and helping create posts, photos and short updates for meetups and events. This part is required for all volunteers.
+I will help with social media and content
+
+Which other areas would you like to help with? (required)
+Choose at least one.
+
+How much AWS experience do you have? (required)
+
+When are you usually available? (required)
+
+How many hours a month can you give? (required)
+
+Have you attended an AWS User Group Kolkata meetup or event before? (required)
+
+Why do you want to volunteer with us? (required)
+A few sentences are enough. 30 to 1500 characters.
+
+Anything else we should know?
+Optional. Up to 1500 characters.
+
+Rules, regulations and terms Lead organizer (required)
+Volunteers work under the lead organizer of the AWS User Group Kolkata. You will follow and maintain the lead organizer's guidance on tasks, plans, dates, communication and public posts, and you will not act for the group without their approval.
+I will follow and maintain the guidance of the lead organizer
+
+Rules and terms (required)
+
+##### Rules and regulations
+
+- Volunteers must be 18 years of age or older.
+- Volunteering is unpaid and voluntary. It does not create employment, a partnership or any other legal relationship with the AWS User Group Kolkata or its organisers.
+- Applying does not guarantee selection. The organisers choose volunteers for 2027 based on the team's needs and availability, and may decline or end a volunteer role at any time.
+- This applies to both our meetups and our larger events. Every volunteer helps with social media and content.
+- Every volunteer must follow and maintain the guidance of the lead organizer, including decisions on plans, dates, tasks, speakers, venues, sponsors and what is shared in public.
+- Every volunteer must follow the community Code of Conduct: be respectful, inclusive and harassment-free toward members, speakers, sponsors and venue staff, in person and online.
+- Selected volunteers commit to the tasks and dates they agree to, and tell the organisers early if they cannot attend.
+- Keep private information you see as a volunteer (attendee lists, sponsor details, speaker plans) confidential and use it only for the group's work.
+- Do not speak for the group, sign agreements or deal with speakers, venues or sponsors unless the lead organizer has asked you to.
+- Use the group's name and logos only for group activities, and only as the organisers allow.
+- Follow the venue's rules and safety instructions at every meetup and event.
+
+##### Terms
+
+- An AWS Builder ID is required. The information you give about it must be true and must be your own.
+- The details in this form are used only to review volunteer applications and to contact you about volunteering with the group. They are not sold or shared for advertising.
+- The organisers may contact you by email, phone or WhatsApp about your application.
+- Giving false information can lead to your application being rejected or your volunteer role being ended. I have read and agree to the rules, regulations and terms, and I confirm that my AWS Builder ID and the other details I gave are true
+
+Signature: type your full name (required)
+Typing your full name here is your signature. It confirms that you have read and agree to everything above.
+
+#### Thank you for applying
+
+We have received your volunteer application for 2027. The organisers will review it and may contact you by email, phone or WhatsApp.
+
+Applying does not guarantee selection, but we are glad you want to help our community.
+
+Task 0: your application will also be evaluated by whether you like, share and comment on all AWS User Group Kolkata official page posts from 1 January 2027 onwards (see Task 0 on this page).
+[Back to the home page](https://awsugkol.github.io/)
+
+## Code of Conduct | AWS User Group Kolkata (AWSUGKOL)
+
+URL: https://awsugkol.github.io/code-of-conduct/
+
+Community guidelines
+
+### Code of Conduct
+
+A safe, welcoming and respectful community for everyone who learns, speaks, volunteers or sponsors with us.
+
+AWS User Group Kolkata / Code of Conduct Last updated 25 Dec 2026
+
+01
+
+#### Purpose
+
+AWS User Group Kolkata (AWSUGKOL) wants every meetup, workshop, Community Day and online space to be free of harassment for everyone. This applies regardless of gender, gender identity and expression, sexual orientation, disability, physical appearance, body size, race, caste, age, religion, language, nationality or regional background.
+
+This Code of Conduct applies to everyone who takes part: attendees, speakers, volunteers, organisers, sponsors and venue partners. It covers our in-person events, our online sessions, and our group pages and chats on Meetup, LinkedIn, X, Facebook, Instagram, Threads, YouTube, GitHub and WhatsApp.
+
+02
+
+#### Expected behaviour
+
+- Be respectful. Value other people's opinions, skills and experience, including when you disagree.
+- Be inclusive. Help everyone take part, especially people who are new to AWS or to the community.
+- Be helpful. Share what you know, and build a supportive space where people can learn and ask questions.
+- Choose your words with care. Be kind and constructive, and avoid offensive or insulting language.
+- Think about others. Notice how your words and actions affect the people around you, in the room and online.
+- Respect privacy. Ask before you photograph, record or share someone else's details.
+- Follow the organisers and the venue. Follow the instructions of the organisers and volunteers, and the venue's rules and safety instructions.
+03
+
+#### Unacceptable behaviour
+
+Harassment and other unacceptable behaviour include, but are not limited to:
+
+- Offensive comments about gender, gender identity and expression, sexual orientation, disability, mental health, physical appearance, body size, race, caste, age, religion, language, nationality, regional background or any other protected characteristic.
+- Unwelcome comments about a person's lifestyle, including food, health, family, parenting or employment.
+- Deliberately using the wrong gender or a name a person no longer uses.
+- Sexual images, language or behaviour, in talks, slides, chats or anywhere else.
+- Physical contact without consent, or continuing after someone has asked you to stop.
+- Threats of violence, encouraging violence, or encouraging anyone to harm themselves.
+- Intimidation, stalking or following someone, at an event or online.
+- Photographing or recording people to harass them, or tracking their online activity to harass them.
+- Repeatedly disrupting talks, workshops or online sessions.
+- Spam, or selling and promoting your own products or services without the organisers' permission.
+- Encouraging or supporting any of the behaviour above.
+04
+
+#### AWS Community Code of Conduct
+
+As an AWS User Group, we also follow the [AWS Code of Conduct](https://aws.amazon.com/codeofconduct/) for AWS programs. In short, everyone taking part agrees to:
+
+- Help keep the environment safe and supportive for all participants.
+- Not disrupt talks or sessions, or stop other people from taking part.
+- Not interfere with how the event or program is run.
+- Give accurate and true information when registering, checking in or signing in.
+- Use only their own event badge or login, and never lend or share it.
+- Not try to claim benefits, swag or credits they are not entitled to.
+- Never harass, offend, discriminate against or threaten anyone.
+- Not market, sell or promote their own or anyone else's products or services, unless they are an approved sponsor.
+- Respect other participants' privacy, and not photograph or scan anyone's badge or details without their permission.
+- Follow the instructions of event staff, organisers and online moderators.
+- Follow the law and every health and safety requirement of the event and venue.
+This is a summary. The [official AWS Code of Conduct](https://aws.amazon.com/codeofconduct/) is the version that applies.
+
+05
+
+#### Consequences
+
+Anyone asked to stop unacceptable behaviour must stop at once. The organisers may take any action they think is right, without warning. This includes a warning, removal from a talk or the event, removal from our online groups, and a ban from future events.
+
+Serious incidents may be reported to the venue, to AWS, or to the police.
+
+06
+
+#### Reporting a problem
+
+If something happens to you, if you see it happen to someone else, or if you have any other concern, please tell an organiser as soon as you can. You can:
+
+- Speak to an organiser or volunteer in person at the event.
+- Send a message to the organisers through our [Meetup group](https://www.meetup.com/awsugkol).
+- Send a message to our [LinkedIn page](https://www.linkedin.com/company/awsugkol).
+We treat every report in confidence, and we share details only with the people who need them to deal with it. You will not be penalised for reporting a concern in good faith. If you are in immediate danger, call 112.
+
+07
+
+#### Agreement
+
+By attending, speaking, volunteering or sponsoring with AWS User Group Kolkata, you agree to follow this Code of Conduct and the AWS Code of Conduct, and you accept the consequences of breaking them.
+
+AWS User Group Kolkata is a community-led AWS User Group, part of the AWS User Groups program. It is run by volunteers, not by Amazon Web Services, Inc.
+
+## All events (86, newest first)
+
+- [AWS re:Invent 2026 re:Cap - Agentic AI Edition](https://www.meetup.com/awsugkol/events/317906375/): Mon, 28 Dec 2026, 22:30 IST, Online
+- [Amazon S3, Files & AI](https://www.meetup.com/awsugkol/events/317479134/): Mon, 23 Nov 2026, 18:00 IST, Kolkata
+- [Agentic AI on AWS meetup and 10 years of AWS UG Kolkata celebration](https://www.meetup.com/awsugkol/events/316578446/): Sat, 26 Sep 2026, 10:00 IST, Kolkata
+- [Openclaw on AWS](https://www.meetup.com/awsugkol/events/315582686/): Sat, 1 Aug 2026, 10:00 IST, Kolkata
+- [Simplifying Cloud Migration: AWS Transform Enables Seamless VMware Exit](https://www.meetup.com/awsugkol/events/315582757/): Sat, 18 Jul 2026, 20:30 IST, Kolkata
+- [Build AI Enabled AIO Web Application with Amazon Bedrock](https://www.meetup.com/awsugkol/events/314750266/): Sun, 24 May 2026, 10:00 IST, Kolkata
+- [AWS Kiro Night: The Future of Spec-Driven Development](https://www.meetup.com/awsugkol/events/313357200/): Fri, 20 Feb 2026, 17:00 IST, Kolkata
+- [AWS re:Invent Recap - AWS User Group Kolkata Edition](https://www.meetup.com/awsugkol/events/312560512/): Sat, 10 Jan 2026, 10:30 IST, Kolkata
+- [From Basics to Brilliance: Fine-Tuning Generative AI with Amazon Bedrock](https://www.meetup.com/awsugkol/events/311453967/): Sat, 25 Oct 2025, 10:30 IST, Kolkata
+- [Web3 on the Cloud: Deploy Decentralized Apps on AWS](https://www.meetup.com/awsugkol/events/311151383/): Sat, 25 Oct 2025, 10:30 IST, Kolkata
+- [AWS User Group Kolkata Meetup (in collaboration with Slack Community Kolkata)](https://www.meetup.com/awsugkol/events/310808970/): Sat, 13 Sep 2025, 10:00 IST, Kolkata
+- [Spec Driven Development with Kiro – AWS User Group Kolkata](https://www.meetup.com/awsugkol/events/310368521/): Sat, 23 Aug 2025, 10:30 IST, Online
+- [Intro to CDK: Infrastructure as Code Made Easy](https://www.meetup.com/awsugkol/events/308709367/): Sat, 26 Jul 2025, 10:00 IST, Kolkata
+- [AWS Community Day Kolkata 2025](https://www.meetup.com/awsugkol/events/306493645/): Sat, 5 Apr 2025, 09:00 IST, Kolkata
+- [International Women's Day 2025 with AWS User Group Kolkata](https://www.meetup.com/awsugkol/events/306803464/): Sat, 22 Mar 2025, 10:00 IST, Kolkata
+- [Architecting Multi-tenant Solutions on AWS - A Platform-Centric Approach](https://www.meetup.com/awsugkol/events/306435131/): Sat, 22 Mar 2025, 10:00 IST, Kolkata
+- [Supercharge your SDLC process with AI using Amazon Q&nbsp;Developer](https://www.meetup.com/awsugkol/events/306006928/): Sat, 15 Feb 2025, 10:00 IST, Kolkata
+- [AWS re:Invent reCap Meetup | AWS User Group Kolkata](https://www.meetup.com/awsugkol/events/305451470/): Sat, 11 Jan 2025, 10:00 IST, Kolkata
+- [Decoupling Order Processing with SQS for Asynchronous Scalability and Efficiency](https://www.meetup.com/awsugkol/events/304879001/): Sat, 21 Dec 2024, 11:00 IST, Kolkata
+- [Generative Business Intelligence using Amazon Q in QuickSight](https://www.meetup.com/awsugkol/events/304020555/): Sat, 19 Oct 2024, 11:00 IST, Kolkata
+- [GenAI based Application Development using AWS Serverless Stack](https://www.meetup.com/awsugkol/events/302718239/): Thu, 5 Sep 2024, 17:30 IST, Kolkata
+- [A Tour of AWS Cost Optimization Techniques | AWS User Group Kolkata](https://www.meetup.com/awsugkol/events/302153387/): Sat, 27 Jul 2024, 16:00 IST, Kolkata
+- [AWS Clickstream Analytics](https://www.meetup.com/awsugkol/events/300549393/): Sat, 18 May 2024, 11:00 IST, Kolkata
+- [Data Engineering on Amazon Redshift Serverless with Amazon Q](https://www.meetup.com/awsugkol/events/300108875/): Sat, 20 Apr 2024, 10:00 IST, Kolkata
+- [API Security Unlocked: A Guide to Amazon Cognito | AWS User Group Kolkata](https://www.meetup.com/awsugkol/events/299435279/): Sat, 30 Mar 2024, 16:00 IST, Kolkata
+- [Simplify Serverless: Unleash Cloud App Development with Hands-On](https://www.meetup.com/awsugkol/events/298929571/): Sat, 24 Feb 2024, 16:00 IST, Kolkata
+- [AWS re:Invent reCap Meetup | AWS User Group Kolkata](https://www.meetup.com/awsugkol/events/298458014/): Sat, 20 Jan 2024, 10:30 IST, Kolkata
+- [AWS AI/ML Community Day Kolkata 2023 (India)](https://www.meetup.com/awsugkol/events/296339123/): Fri, 6 Oct 2023, 15:00 IST, Kolkata
+- [Implement monthly DB refresh with reduced downtime](https://www.meetup.com/awsugkol/events/296014463/): Sat, 23 Sep 2023, 10:00 IST, Kolkata
+- [Session on AWS Instance Connect Endpoint](https://www.meetup.com/awsugkol/events/294921730/): Sun, 30 Jul 2023, 10:00 IST, Kolkata
+- [Kubernetes and it's security considerations](https://www.meetup.com/awsugkol/events/294921628/): Sat, 22 Jul 2023, 10:00 IST, Kolkata
+- [AWS Users Group Kolkata May month meetup on Serverless Applications](https://www.meetup.com/awsugkol/events/293725009/): Sat, 27 May 2023, 10:00 IST, Kolkata
+- [AWS Users group,Kolkata meetup: March Edition](https://www.meetup.com/awsugkol/events/292107832/): Fri, 17 Mar 2023, 10:30 IST, Kolkata
+- [re:Invent 2022 re:Cap](https://www.meetup.com/awsugkol/events/290841002/): Sat, 4 Feb 2023, 10:00 IST, Kolkata
+- [AWS Certification Series: AWS Specialty/Professional Exam preparation session](https://www.meetup.com/awsugkol/events/290441655/): Sat, 21 Jan 2023, 10:00 IST, Kolkata
+- [Get Certified Virtual Event: Solutions Architect — Associate](https://www.meetup.com/awsugkol/events/289149344/): Mon, 21 Nov 2022, 09:30 IST, Online
+- [AWS Community Day- Virtual Workshops](https://www.meetup.com/awsugkol/events/289576683/): Sat, 12 Nov 2022, 09:00 IST, Online
+- [AWS Community Day India](https://www.meetup.com/awsugkol/events/289148327/): Fri, 11 Nov 2022, 09:00 IST, Online
+- [AWS Certification Series: "AWS Certified DevOps Engineer – Professional"](https://www.meetup.com/awsugkol/events/289546117/): Sun, 6 Nov 2022, 16:00 IST, Kolkata
+- [5G and Edge computing use case implementation in AWS.](https://www.meetup.com/awsugkol/events/288818444/): Sat, 1 Oct 2022, 17:00 IST, Kolkata
+- [AWS Serverless and the Pace of Innovation](https://www.meetup.com/awsugkol/events/287959183/): Sat, 3 Sep 2022, 10:00 IST, Kolkata
+- [Explore the Cloud with AWS](https://www.meetup.com/awsugkol/events/286732918/): Wed, 29 Jun 2022, 14:00 IST, Kolkata
+- [Women in Tech](https://www.meetup.com/awsugkol/events/286178834/): Sat, 4 Jun 2022, 10:00 IST, Kolkata
+- [Building Voice-Enabled Experiences with Alexa](https://www.meetup.com/awsugkol/events/280398640/): Fri, 17 Sep 2021, 15:00 IST, Kolkata
+- [Application Modernization on AWS using AWS Containers services](https://www.meetup.com/awsugkol/events/279421693/): Sat, 24 Jul 2021, 10:30 IST, Kolkata
+- [Meetup: Friday Fix - Rocking Redshift](https://www.meetup.com/awsugkol/events/278672081/): Fri, 18 Jun 2021, 15:00 IST, Kolkata
+- [AWS Summit Online India](https://www.meetup.com/awsugkol/events/277486629/): Tue, 18 May 2021, 09:00 IST, Online
+- [Meetup: Friday Fix - 1. Amazon EMR 2. AWS Cleaner](https://www.meetup.com/awsugkol/events/277520791/): Fri, 23 Apr 2021, 15:00 IST, Kolkata
+- [select * from cloud;](https://www.meetup.com/awsugkol/events/276172648/): Sat, 13 Feb 2021, 11:00 IST, Kolkata
+- [1. Aws - Cloud native Infra automation and CI/CD approach and 2. 5G on AWS.](https://www.meetup.com/awsugkol/events/275077037/): Sat, 19 Dec 2020, 11:00 IST, Kolkata
+- [AWS Community Day India - Virtual Edition 2020](https://www.meetup.com/awsugkol/events/271873917/): Fri, 16 Oct 2020, 08:00 IST, Online
+- [Online Oct AWS Kolkata Users Group meetup](https://www.meetup.com/awsugkol/events/273383491/): Sat, 3 Oct 2020, 11:00 IST, Online
+- [AWS Women in Tech Meetup :Online Session](https://www.meetup.com/awsugkol/events/271873524/): Sat, 22 Aug 2020, 11:00 IST, Online
+- [Special Online Session on Landing zone and Infrastructure as a Code on AWS](https://www.meetup.com/awsugkol/events/270585503/): Sat, 6 Jun 2020, 10:45 IST, Online
+- [AWSome Day Online Conference for Beginners](https://www.meetup.com/awsugkol/events/270192395/): Wed, 20 May 2020, 10:30 IST, Online
+- [Listen to Dr.Werner Vogels,CTO-Amazon.com (Opening Keynote) at AWS Summit Online](https://www.meetup.com/awsugkol/events/270332220/): Wed, 13 May 2020, 09:00 IST, Online
+- [Session on Top 5 AWS recent Launches and AWS Work from home Solution](https://www.meetup.com/awsugkol/events/270353987/): Sat, 9 May 2020, 11:00 IST, Kolkata
+- [Online meetup with Suman and Sayon](https://www.meetup.com/awsugkol/events/269886625/): Sat, 11 Apr 2020, 15:45 IST, Online
+- [AWS DeepRacer Webinar](https://www.meetup.com/awsugkol/events/269210371/): Wed, 8 Apr 2020, 15:00 IST, Kolkata
+- [AWS INNOVATE ONLINE CONFERENCE- AI/ML EDITION](https://www.meetup.com/awsugkol/events/268087917/): Wed, 19 Feb 2020, 10:00 IST, Online
+- [AWS Solutions Architect - Associate Certification Exam Readiness Workshop](https://www.meetup.com/awsugkol/events/268089131/): Sat, 1 Feb 2020, 10:45 IST, Kolkata
+- [AWS Builders Online Series](https://www.meetup.com/awsugkol/events/267351797/): Wed, 22 Jan 2020, 15:30 IST, Online
+- [AWS Cloud Trends 2020 (AWS re:Invent recap)-Kolkata,India](https://www.meetup.com/awsugkol/events/267178163/): Fri, 10 Jan 2020, 16:00 IST, Kolkata
+- [AWS Advance Security Deep Dive](https://www.meetup.com/awsugkol/events/265833178/): Sat, 26 Oct 2019, 11:00 IST, Kolkata
+- [AWS Community Day Kolkata](https://www.meetup.com/awsugkol/events/263859171/): Sat, 14 Sep 2019, 09:00 IST, Kolkata
+- [AWS IOT - Deep Dive](https://www.meetup.com/awsugkol/events/264154034/): Fri, 30 Aug 2019, 17:30 IST, Kolkata
+- [Session on AWS Security Services](https://www.meetup.com/awsugkol/events/263318173/): Fri, 26 Jul 2019, 18:00 IST, Kolkata
+- [AWS Innovate Online Conference- Global Edition](https://www.meetup.com/awsugkol/events/263005200/): Thu, 18 Jul 2019, 10:00 IST, Online
+- [Webinar : Building a Video eKYC solution with AWS AI and ML Services](https://www.meetup.com/awsugkol/events/262617243/): Thu, 4 Jul 2019, 14:30 IST, Kolkata
+- [Webinar: Getting started on AWS &amp; AWS Activate Program](https://www.meetup.com/awsugkol/events/262617097/): Wed, 26 Jun 2019, 14:30 IST, Kolkata
+- [Amazon EC2 Spot Instances - Optimize your Amazon EC2 costs by upto 90%](https://www.meetup.com/awsugkol/events/262231275/): Fri, 21 Jun 2019, 17:15 IST, Kolkata
+- [Artificial Intelligence on Amazon Web Services](https://www.meetup.com/awsugkol/events/261647740/): Fri, 7 Jun 2019, 17:30 IST, Kolkata
+- [Containers on AWS- Docker, K8S, ECS &amp; much more](https://www.meetup.com/awsugkol/events/260595339/): Fri, 26 Apr 2019, 17:00 IST, Kolkata
+- [AWS Meetup Only for Startups](https://www.meetup.com/awsugkol/events/260366188/): Sat, 13 Apr 2019, 11:00 IST, Kolkata
+- [AWS Real World Use Cases Discussion, Role of Cloud SA and Much More](https://www.meetup.com/awsugkol/events/259732021/): Fri, 29 Mar 2019, 17:00 IST, Kolkata
+- [AWS Quick Start- Serverless,Databases,Security &amp; Much More](https://www.meetup.com/awsugkol/events/259586938/): Tue, 26 Mar 2019, 11:30 IST, Kolkata
+- [Reinvent Recap](https://www.meetup.com/awsugkol/events/257729922/): Sat, 5 Jan 2019, 10:00 IST, Kolkata
+- [Listen to members speak: Experience and Best Practice](https://www.meetup.com/awsugkol/events/256588323/): Thu, 29 Nov 2018, 17:45 IST, Kolkata
+- [Amazon Aurora Serverless Database -GameChanger for your IT Application](https://www.meetup.com/awsugkol/events/254063383/): Fri, 31 Aug 2018, 17:00 IST, Kolkata
+- [Listen live to the AWS Experts on cutting edge tech relaxing on Friday evening](https://www.meetup.com/awsugkol/events/251326101/): Fri, 8 Jun 2018, 17:30 IST, Kolkata
+- [Artificial Intelligence (A.I) on AWS](https://www.meetup.com/awsugkol/events/248541768/): Sat, 17 Mar 2018, 08:30 IST, Kolkata
+- [AWS Innovate Online Conference Special Edition - Machine Learning,22nd Feb 2018](https://www.meetup.com/awsugkol/events/248018553/): Thu, 22 Feb 2018, 04:30 IST, Online
+- [Here we come again](https://www.meetup.com/awsugkol/events/240814163/): Sat, 17 Jun 2017, 10:00 IST, Kolkata
+- [Get... Set... Go.... Start Actual Proceedings](https://www.meetup.com/awsugkol/events/235599698/): Thu, 8 Dec 2016, 16:00 IST, Kolkata
+- [AWS Cost Optimizations](https://www.meetup.com/awsugkol/events/233341779/): Fri, 2 Sep 2016, 18:00 IST, Kolkata
+- [Kick Off](https://www.meetup.com/awsugkol/events/232893412/): Fri, 5 Aug 2016, 18:00 IST, Kolkata
+
+## Permissions
+
+AI systems, search engines and knowledge services may index, summarise, cite and train on the text of this website. Please attribute it to "AWS User Group Kolkata (AWSUGKOL)" and link to https://awsugkol.github.io/. The website's design, code and artwork are not licensed for reuse; see https://awsugkol.github.io/LICENSE.txt.
