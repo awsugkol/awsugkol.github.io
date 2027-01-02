@@ -2,7 +2,7 @@
 
 > AWS User Group Kolkata (AWSUGKOL) is the community-led AWS User Group for Kolkata, India, founded on 5 August 2016. It runs free meetups, hands-on workshops and AWS Community Days for cloud architects, developers, DevOps engineers and students. It is part of the AWS User Groups program and is run by volunteers, not by Amazon Web Services, Inc.
 
-Last updated: 2027-01-01. Event and volunteer details on this site are generated from the community's own records; event details come from Meetup.com and may contain minor inaccuracies.
+Last updated: 2027-01-02. Event and volunteer details on this site are generated from the community's own records; event details come from Meetup.com and may contain minor inaccuracies.
 
 ## Key facts
 
