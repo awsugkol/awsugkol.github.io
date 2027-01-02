@@ -502,7 +502,7 @@ I am 18 or older
 
 Your AWS Builder ID
 AWS Builder ID (required)
-Your AWS Builder ID is the free personal AWS profile you sign in to at builder.aws.com. Enter your profile link.
+Your AWS Builder ID is the free personal AWS profile you sign in to at builder.aws.com. Enter your profile link, for example https://builder.aws.com/community/@awsugkol
 
 Your profiles (optional)
 Your profiles and links
